@@ -1,1 +1,1 @@
-![DB Schema](https://drawsql.app/teamferret/diagrams/canihunt)
+https://drawsql.app/teamferret/diagrams/canihunt
